@@ -1,5 +1,7 @@
 .header {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .button {
@@ -14,4 +16,8 @@
     border-radius: 50%;
 
     color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
 }

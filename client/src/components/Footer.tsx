@@ -11,8 +11,12 @@ export const Footer = (props: FooterProps) => {
 
     return (
         <footer className={styles.footer}>
-            Todo: {todoItems}
-            Done: {todoItems}
+            <div>
+                Todo: {todoItems ?? 0}
+            </div>
+            <div>
+                Done: {doneItems ?? 0}
+            </div>
         </footer>
     );
 };
