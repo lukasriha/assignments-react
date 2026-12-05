@@ -18,3 +18,8 @@
 .item:hover .controls {
     opacity: 100%;
 }
+/* Takes the place of the label and controls while editing, so the form fills the rest of the row. */
+.editForm {
+    flex: 1;
+    margin-left: 15px;
+}

@@ -4,15 +4,61 @@
     width: 25px;
     height: 25px;
 
-    background-color: var(--grass-9);
     border: 1px solid;
-    border-color: var(--olive-9);
     border-radius: 50%;
 
-    color: #fff;
-    
     cursor: pointer;
     display: flex;
     justify-content: center;
     align-items: center;
+
+    transition: background-color 120ms ease-in-out;
+}
+
+/* `all: unset` removes the native focus ring, so restore a visible one for keyboard users. */
+.button:focus-visible {
+    outline: 2px solid var(--olive-12);
+    outline-offset: 2px;
+}
+
+.primary {
+    background-color: var(--grass-9);
+    border-color: var(--olive-9);
+    color: #fff;
+}
+
+.primary:hover {
+    background-color: var(--grass-10);
+}
+
+.primary:active {
+    background-color: var(--grass-11);
+}
+
+.secondary {
+    background-color: var(--olive-3);
+    border-color: var(--olive-7);
+    color: var(--olive-11);
+}
+
+.secondary:hover {
+    background-color: var(--olive-4);
+}
+
+.secondary:active {
+    background-color: var(--olive-5);
+}
+
+.danger {
+    background-color: var(--red-9);
+    border-color: var(--red-10);
+    color: #fff;
+}
+
+.danger:hover {
+    background-color: var(--red-10);
+}
+
+.danger:active {
+    background-color: var(--red-11);
 }

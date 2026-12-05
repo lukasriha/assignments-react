@@ -7,27 +7,26 @@ import "./global.css";
 import { ListItem } from "./components/ListItem";
 import { Loading } from "./components/Loading";
 import { Error } from "./components/Error";
-import { noop } from "./utils";
 import { useListItems } from "./hooks";
 
 export const App = () => {
-    const { error, isLoading, items } = useListItems();
+    const { error, isLoading, items, addItem, editItemLabel, toggleItemDone, deleteItem } = useListItems();
     const completedItemsCount = items.filter((item) => item.isDone).length;
     const todoItemsCount = items.filter((item) => !item.isDone).length;
 
     return (
         <Container>
             <Layout>
-                <Header onItemAdd={() => console.warn("unimplemented")}>To Do app</Header>
+                <Header onItemAdd={addItem}>To Do app</Header>
                 <List>
                     {items?.map((item) => (
                         <ListItem
                             key={item.id}
                             isDone={item.isDone}
                             label={item.label}
-                            onItemDelete={noop}
-                            onItemDoneToggle={noop}
-                            onItemLabelEdit={noop}
+                            onItemDelete={() => deleteItem(item.id)}
+                            onItemDoneToggle={(isDone) => toggleItemDone(item, isDone)}
+                            onItemLabelEdit={(label) => editItemLabel(item, label)}
                         />
                     ))}
                 </List>

@@ -1,5 +1,5 @@
-import { action } from "@storybook/addon-actions";
-import { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
+import { action } from "storybook/actions";
 
 import { List } from "../List";
 import { ListItem, LiteeItemProp } from "../ListItem";
@@ -7,10 +7,10 @@ import { ListItem, LiteeItemProp } from "../ListItem";
 const meta = {
     title: "List",
     component: List,
-} as Meta<typeof List>;
+} satisfies Meta<typeof List>;
 export default meta;
 
-type Story = StoryObj<typeof ListItem>;
+type Story = StoryObj<typeof meta>;
 
 const emptyHandlers: Pick<LiteeItemProp, "onItemLabelEdit" | "onItemDoneToggle" | "onItemDelete"> = {
     onItemLabelEdit: action("Edit requested"),
@@ -21,9 +21,9 @@ const emptyHandlers: Pick<LiteeItemProp, "onItemLabelEdit" | "onItemDoneToggle" 
 export const WithItems: Story = {
     args: {
         children: [
-            <ListItem {...emptyHandlers} label={"Lorem ipsum dolor"} isDone={false} />,
-            <ListItem {...emptyHandlers} label={"Nullam Adipiscing Ridiculus Fusce"} isDone={false} />,
-            <ListItem {...emptyHandlers} label={"Mattis Tristique Parturient "} isDone={true} />,
+            <ListItem key={1} {...emptyHandlers} label={"Lorem ipsum dolor"} isDone={false} />,
+            <ListItem key={2} {...emptyHandlers} label={"Nullam Adipiscing Ridiculus Fusce"} isDone={false} />,
+            <ListItem key={3} {...emptyHandlers} label={"Mattis Tristique Parturient "} isDone={true} />,
         ],
     },
 };

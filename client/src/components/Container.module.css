@@ -3,8 +3,15 @@
     align-items: center;
     justify-content: center;
 
-    width: 100vw;
-    height: 100vh;
+    /*
+     * min-height (not height) lets the container grow with the content, so a long list scrolls
+     * normally instead of overflowing above the top of the viewport where it can't be reached.
+     * width: 100% instead of 100vw avoids a horizontal scrollbar once a vertical one appears.
+     */
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 0;
 
     background-color: var(--olive-1);
 }

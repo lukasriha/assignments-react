@@ -1,7 +1,8 @@
 .layout {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    /* Content stacks from the top; the footer pins itself to the bottom with `margin-top: auto` (B1/B2). */
+    gap: 15px;
 
     width: 100%;
     max-width: 600px;

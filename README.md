@@ -47,7 +47,7 @@ Using the provided UI components, implement the following modifications, bugfixe
 
 #### Bugs
 
-- [ ] **B1**: `List` content
+- [x] **B1**: `List` content
     - Fix the content alignment of the non-empty `List` component.
 - [x] **B2**: `Footer` alignment
     - Fix the `Layout` component so the `Footer` is always attached to the bottom of the `Layout`.
@@ -61,18 +61,18 @@ _Fix all other bugs and visual imperfections you find._
 - [x] **F2**: Load todo items
     - After opening the application, todo items should be loaded from the server
     - The todo items should be displayed in the `List` component.
-- [ ] **F3**: Add a todo item
+- [x] **F3**: Add a todo item
     - Implement logic, which toggles visibility between the "add" button in the `Header` and a `Form` component.
     - Entering a value inside the `Form` component and submitting it should create a new todo item.
     - Data should be persisted on the server via an API call.
-- [ ] **F4**: Edit a todo item's label
+- [x] **F4**: Edit a todo item's label
     - Implement logic, which toggles visibility between the "edit" button in the `ListItem` and a `Form` component.
     - Entering a value inside the `Form` component and submitting it should edit the existing todo item.
     - Changes to the data should be persisted on the server via an API call.
-- [ ] **F5**: Complete a todo item
+- [x] **F5**: Complete a todo item
     - After clicking on the checkbox in the `ListItem`, the todo item should toggle between "done" and "todo" states.
     - Changes to the data should be persisted on the server via an API call.
-- [ ] **F6**: Delete a todo item
+- [x] **F6**: Delete a todo item
     - After clicking the "delete" button in the `ListItem`, the todo item should be deleted.
     - Changes to the data should be persisted on the server via an API call.
 - [x] **F7**: Sort the todo items
@@ -95,13 +95,13 @@ _Fix all other bugs and visual imperfections you find._
 
 #### Stories (optional tasks)
 
-- [ ] **SB1**: Add a story/stories for the `Layout` component.
-- [ ] **SB2**: Add stories showing available `Button` variants.
-- [ ] **SB3**: Add a story showcasing the `ListItem` actions visibility change on hover (implemented in _"UI3"_).
+- [x] **SB1**: Add a story/stories for the `Layout` component.
+- [x] **SB2**: Add stories showing available `Button` variants.
+- [x] **SB3**: Add a story showcasing the `ListItem` actions visibility change on hover (implemented in _"UI3"_).
 
 ### Server
 
-- [ ] **S1**: Implement a custom endpoint for marking single todo item as "done". Calling this endpoint sets the `done` field to `true` and the `finishedAt` field to current time. Use this new endpoint in the client.
+- [x] **S1**: Implement a custom endpoint for marking single todo item as "done". Calling this endpoint sets the `done` field to `true` and the `finishedAt` field to current time. Use this new endpoint in the client.
 
 ## Additional Comments
 

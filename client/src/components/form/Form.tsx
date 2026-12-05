@@ -31,7 +31,7 @@ export const Form = (props: FormProps) => {
             <Button type={"submit"}>
                 <CheckIcon />
             </Button>
-            <Button type={"reset"}>
+            <Button type={"reset"} variant="secondary">
                 <Cross1Icon />
             </Button>
         </form>
